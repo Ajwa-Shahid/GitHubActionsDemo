@@ -1,0 +1,8 @@
+name: Hello World Workflow      # name of the workflow
+on: push # Triggers the workflow on any push event to the repository
+jobs:
+  my-job:
+    runs-on: ubuntu-latest         # Specifies that the job runs on a GitHub-hosted Ubuntu runner
+    steps:
+      - name: my-step
+        run: echo "Hello, world!"  # Runs the echo command to print the message
